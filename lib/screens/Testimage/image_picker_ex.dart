@@ -29,7 +29,7 @@ class _ImagePickerExState extends State<ImagePickerEx> {
         child: Column(
           children: [
             Container(
-              height: 200,
+              height: 205,
               width: double.infinity,
               decoration: BoxDecoration(
                 color: Colors.deepOrange,
