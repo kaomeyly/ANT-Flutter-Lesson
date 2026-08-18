@@ -32,7 +32,7 @@ class _ImagePickerExState extends State<ImagePickerEx> {
               height: 205,
               width: double.infinity,
               decoration: BoxDecoration(
-                color: Colors.deepOrange,
+                color: Colors.deepOrangeAccent,
                 borderRadius: BorderRadius.circular(10),
               ),
               child: Image.file(
