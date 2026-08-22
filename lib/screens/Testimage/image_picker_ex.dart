@@ -54,7 +54,7 @@ class _ImagePickerExState extends State<ImagePickerEx> {
                           Icon(
                             Icons.image_outlined,
                             size: 30,
-                            color: Colors.black,
+                            color: Colors.grey,
                           ),
                         ],
                       ),
